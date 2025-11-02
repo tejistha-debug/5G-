@@ -1,0 +1,18 @@
+:root {
+  --bg-color: #deded0;
+  --text-color: #0d1b2a;
+}
+
+[data-theme='dark'] {
+  --bg-color: #0d1b2a;
+  --text-color: #deded0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+
